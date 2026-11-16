@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-09T06:09:56.205Z",
+  "generatedAt": "2026-11-16T06:10:37.222Z",
   "period": {
     "days": 30,
-    "from": "2026-10-10T06:09:52.532Z",
-    "to": "2026-11-09T06:09:56.205Z"
+    "from": "2026-10-17T06:10:33.116Z",
+    "to": "2026-11-16T06:10:37.222Z"
   },
   "repository": "AIS-Commercial-Business-Unit/AgenticSDLC",
   "auditEvents": {
@@ -84,7 +84,7 @@
     "tier": "Ad Hoc"
   },
   "maturityProfile": {
-    "generated_at": "2026-11-09T06:09:56.204Z",
+    "generated_at": "2026-11-16T06:10:37.221Z",
     "overall_score": 4.6,
     "overall_label": "Measured",
     "dimensions": [
