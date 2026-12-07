@@ -1,6 +1,6 @@
 # Governance Summary Grid
 
-> Generated: 2026-11-30 06:10:25 UTC  
+> Generated: 2026-12-07 06:09:57 UTC  
 > Registry: `framework/templates/governance-registry.yaml`  
 > Total entries: **29** | ⚠️ Overdue: **29** | 🔔 Due soon: **0** | ✅ Healthy: **0**
 
